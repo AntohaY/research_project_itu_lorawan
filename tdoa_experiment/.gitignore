@@ -1,0 +1,42 @@
+# Only reviewed experiment files are included; other notes stay local.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/requirements-plots.txt
+!/__init__.py
+!/__main__.py
+!/model.py
+!/solver.py
+!/chan_ho.py
+!/reporting.py
+!/experiment.py
+!/tests/
+!/results/
+
+/tests/*
+!/tests/test_*.py
+
+# Retain the main experiment and the pilot records used by its freshness check.
+# Older research, smoke and development runs remain local.
+/results/*
+!/results/loraflexsim_pilot_2026-11-19_sf7_detection.csv
+!/results/fresh_batch_clock_sweep_2026-11-20/
+!/results/chan_ho_comparison/
+
+# The ten small checkpoints are required to reconstruct the matched comparison.
+# Figures can be regenerated from these inputs and the included result tables.
+/results/fresh_batch_clock_sweep_2026-11-20/*
+!/results/fresh_batch_clock_sweep_2026-11-20/run_batches.py
+!/results/fresh_batch_clock_sweep_2026-11-20/report_batches.py
+!/results/fresh_batch_clock_sweep_2026-11-20/manifest.json
+!/results/fresh_batch_clock_sweep_2026-11-20/receptions.csv
+!/results/fresh_batch_clock_sweep_2026-11-20/batch_rates.csv
+!/results/fresh_batch_clock_sweep_2026-11-20/batch_0[1-9].npz
+!/results/fresh_batch_clock_sweep_2026-11-20/batch_10.npz
+
+/results/chan_ho_comparison/*
+!/results/chan_ho_comparison/compare_solvers.py
+!/results/chan_ho_comparison/plot_comparison.py
+!/results/chan_ho_comparison/batch_comparison.csv
+!/results/chan_ho_comparison/pooled_comparison.csv

@@ -1,0 +1,30 @@
+# Publish only the experiment package and the repository entry-point documents.
+/*
+!/.gitignore
+!/README.md
+!/tdoa_experiment/
+
+# Local environments, caches, editor settings and credentials are never inputs.
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+
+# Internal authoring notes and agent configuration remain local.
+AGENTS.md
+PROGRESS.md
+context.md
+Research Notes/
+.agents/
+.codex/

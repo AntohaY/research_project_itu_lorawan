@@ -1,0 +1,67 @@
+{
+  "seed": 2026112001,
+  "batches": 10,
+  "positions_per_batch": 100,
+  "timing_realizations_per_batch": 100,
+  "clock_sd_ns": [
+    0,
+    100,
+    500
+  ],
+  "receiver_sd_ns": [
+    10,
+    100
+  ],
+  "targets_m": [
+    100,
+    500
+  ],
+  "radio": {
+    "sf": 7,
+    "tx_power_dbm": 14.0,
+    "bandwidth_hz": 125000.0,
+    "frequency_hz": 868000000.0,
+    "energy_threshold_dbm": -124.0
+  },
+  "layouts_m": {
+    "surrounding": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1000.0,
+        0.0
+      ],
+      [
+        1000.0,
+        1000.0
+      ],
+      [
+        0.0,
+        1000.0
+      ]
+    ],
+    "western_strip": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1000.0
+      ],
+      [
+        250.0,
+        0.0
+      ],
+      [
+        250.0,
+        1000.0
+      ]
+    ]
+  },
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1"
+}
