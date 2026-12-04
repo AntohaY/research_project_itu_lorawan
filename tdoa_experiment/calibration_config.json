@@ -1,0 +1,13 @@
+{
+  "run_label": "pilot",
+  "seed": 2026120301,
+  "batch_ids": [1],
+  "realizations": 5,
+  "rate_sd_ppm": [0, 0.1, 1],
+  "intervals_s": [0.1, 1, 10],
+  "device_sd_ns": 10,
+  "reference_sd_ns": 10,
+  "horizon_s": 50,
+  "initial_offset_sd_ns": 1000,
+  "layouts": ["surrounding", "western_strip"]
+}

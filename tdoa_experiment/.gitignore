@@ -11,6 +11,9 @@
 !/chan_ho.py
 !/reporting.py
 !/experiment.py
+!/calibration_experiment.py
+!/calibration_config.json
+!/PROGRESS.md
 !/tests/
 !/results/
 
