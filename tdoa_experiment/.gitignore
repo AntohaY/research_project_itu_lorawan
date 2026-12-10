@@ -11,14 +11,14 @@
 !/chan_ho.py
 !/reporting.py
 !/experiment.py
-!/calibration_experiment.py
-!/calibration_config.json
+# Exploratory periodic-calibration experiment remains local.
 !/PROGRESS.md
 !/tests/
 !/results/
 
 /tests/*
 !/tests/test_*.py
+/tests/test_calibration_experiment.py
 
 # Retain the main experiment and the pilot records used by its freshness check.
 # Older research, smoke and development runs remain local.
